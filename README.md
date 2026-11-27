@@ -19,9 +19,11 @@
 
 ## Contribution skyline
 
+June 1 to November 27, 2026
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/activity-dark.svg">
-  <img src="./profile-3d-contrib/activity-light.svg" alt="Coolenz's public GitHub contribution calendar as a 3D skyline, with language and activity breakdowns" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/activity-2026-06-01-to-2026-11-27-dark.svg">
+  <img src="./profile-3d-contrib/activity-2026-06-01-to-2026-11-27-light.svg" alt="Coolenz's public GitHub contribution calendar as a 3D skyline, with language and activity breakdowns" width="100%">
 </picture>
 
 <details>
